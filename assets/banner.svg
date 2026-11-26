@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Genesis Agent OS v2.0 Banner">
+  <defs>
+    <linearGradient id="bg-os" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b0f"/>
+      <stop offset="55%" stop-color="#0b131b"/>
+      <stop offset="100%" stop-color="#071216"/>
+    </linearGradient>
+    <radialGradient id="glow-emerald" cx="22%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="84%" cy="82%" r="52%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="border-os" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.55"/>
+    </linearGradient>
+    <pattern id="grid-os" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="url(#bg-os)" stroke="url(#border-os)" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="url(#grid-os)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="url(#glow-emerald)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="url(#glow-cyan)"/>
+
+  <!-- Top window bar -->
+  <rect x="2" y="2" width="1196" height="44" rx="20" fill="#0d151d" fill-opacity="0.85"/>
+  <rect x="2" y="26" width="1196" height="20" fill="#0d151d" fill-opacity="0.85"/>
+  <line x1="2" y1="46" x2="1198" y2="46" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="30" cy="24" r="5.5" fill="#f87171"/>
+  <circle cx="50" cy="24" r="5.5" fill="#fbbf24"/>
+  <circle cx="70" cy="24" r="5.5" fill="#34d399"/>
+  <text x="96" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#94a3b8" letter-spacing="0.4">genesis-agent-os :: kernel/v2.0.0</text>
+  <rect x="945" y="12" width="230" height="24" rx="12" fill="#064e3b" fill-opacity="0.55" stroke="#34d399" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="1060" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#6ee7b7">NODE &gt;=20 · ZERO DEPS · MIT</text>
+
+  <!-- Main Heading -->
+  <rect x="56" y="72" width="212" height="26" rx="13" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="73" cy="85" r="4" fill="#34d399"/>
+  <text x="86" y="89" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#6ee7b7" letter-spacing="1.2">PORTABLE AGENT OS</text>
+
+  <text x="56" y="154" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="url(#title-grad)" letter-spacing="-1">GENESIS AGENT OS</text>
+  <rect x="614" y="114" width="84" height="34" rx="10" fill="#0e7490" fill-opacity="0.35" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="656" y="137" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="800" fill="#67e8f9">v2.0</text>
+
+  <text x="56" y="194" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18.5" fill="#cbd5e1">
+    Sub-50ms capability routing · L0–L5 execution compilation · 12-gate frontier auditing · immune scars &amp; anti-gaming RL
+  </text>
+
+  <!-- Bottom Telemetry Strip -->
+  <g transform="translate(56, 224)">
+    <rect x="0" y="0" width="256" height="62" rx="12" fill="#0d151d" fill-opacity="0.92" stroke="#34d399" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="18" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="800" fill="#34d399">&lt; 50 ms</text>
+    <text x="18" y="47" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">Local metadata index &amp; compact route</text>
+
+    <rect x="276" y="0" width="256" height="62" rx="12" fill="#0d151d" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="294" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="800" fill="#22d3ee">L0 → L5 Kernel</text>
+    <text x="294" y="47" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">Proportional micro, standard &amp; full</text>
+
+    <rect x="552" y="0" width="256" height="62" rx="12" fill="#0d151d" fill-opacity="0.92" stroke="#34d399" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="570" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="800" fill="#6ee7b7">12/12 Blocked</text>
+    <text x="570" y="47" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">Adversarial red-team &amp; RL anti-gaming</text>
+
+    <rect x="828" y="0" width="260" height="62" rx="12" fill="#0d151d" fill-opacity="0.92" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="846" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="800" fill="#67e8f9">27 CLI Cmds</text>
+    <text x="846" y="47" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12.5" fill="#94a3b8">Windows · macOS · Linux offline-ready</text>
+  </g>
+</svg>

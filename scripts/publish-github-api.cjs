@@ -215,7 +215,7 @@ async function publishRepo(opts = {}) {
   }
 
   const commitBody = {
-    message: `Release genesis-agent-os (${files.length} files, manifest ${digest.digest.slice(0, 12)})`,
+    message: `Release ${repoName} (${files.length} files, manifest ${digest.digest.slice(0, 12)})`,
     tree: treeRes.data.sha,
     parents: parentCommitSha ? [parentCommitSha] : [],
   };

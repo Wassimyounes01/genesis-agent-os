@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Genesis Agent OS L0 to L5 Architecture">
+  <defs>
+    <linearGradient id="bg-arch" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b0f"/>
+      <stop offset="100%" stop-color="#0c151d"/>
+    </linearGradient>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="376" rx="18" fill="url(#bg-arch)" stroke="#1e293b" stroke-width="2"/>
+  <text x="36" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#6ee7b7" letter-spacing="1.1">6-LAYER DETERMINISTIC EXECUTION PIPELINE (L0 → L5)</text>
+  <text x="1164" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#94a3b8">Isolated runtime under .agent-os/</text>
+
+  <!-- 6 Layer Boxes -->
+  <!-- L0 -->
+  <g transform="translate(34, 68)">
+    <rect x="0" y="0" width="168" height="140" rx="12" fill="#0f172a" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#065f46"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#6ee7b7">L0</text>
+    <text x="12" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Route</text>
+    <text x="12" y="74" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Inverted + RL index</text>
+    <text x="12" y="92" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Top-3 skills &amp; scripts</text>
+    <text x="12" y="122" font-family="ui-monospace, monospace" font-size="11" fill="#34d399">&lt; 50ms · &lt;350 tok</text>
+  </g>
+  <line x1="204" y1="138" x2="224" y2="138" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <!-- L1 -->
+  <g transform="translate(226, 68)">
+    <rect x="0" y="0" width="168" height="140" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#155e75"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#67e8f9">L1</text>
+    <text x="12" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Topology</text>
+    <text x="12" y="74" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Solo, Paired, Swarm</text>
+    <text x="12" y="92" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Disjoint file ownership</text>
+    <text x="12" y="122" font-family="ui-monospace, monospace" font-size="11" fill="#22d3ee">&lt;=4 native slots</text>
+  </g>
+  <line x1="396" y1="138" x2="416" y2="138" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <!-- L2 -->
+  <g transform="translate(418, 68)">
+    <rect x="0" y="0" width="168" height="140" rx="12" fill="#0f172a" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#065f46"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#6ee7b7">L2</text>
+    <text x="12" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Budget &amp; Scars</text>
+    <text x="12" y="74" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">&lt;= 6 file shortlist</text>
+    <text x="12" y="92" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">60%/75% checkpoints</text>
+    <text x="12" y="122" font-family="ui-monospace, monospace" font-size="11" fill="#34d399">Blast + Scar match</text>
+  </g>
+  <line x1="588" y1="138" x2="608" y2="138" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <!-- L3 -->
+  <g transform="translate(610, 68)">
+    <rect x="0" y="0" width="168" height="140" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#155e75"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#67e8f9">L3</text>
+    <text x="12" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Peer Bus</text>
+    <text x="12" y="74" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Promoted &gt; Verified</text>
+    <text x="12" y="92" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">PII &amp; secret filter</text>
+    <text x="12" y="122" font-family="ui-monospace, monospace" font-size="11" fill="#22d3ee">&lt;= 180 est. tokens</text>
+  </g>
+  <line x1="780" y1="138" x2="800" y2="138" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <!-- L4 -->
+  <g transform="translate(802, 68)">
+    <rect x="0" y="0" width="168" height="140" rx="12" fill="#0f172a" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#065f46"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#6ee7b7">L4</text>
+    <text x="12" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Independent QA</text>
+    <text x="12" y="74" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">author != verifier</text>
+    <text x="12" y="92" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">default: refuted</text>
+    <text x="12" y="122" font-family="ui-monospace, monospace" font-size="11" fill="#34d399">1-based line proof</text>
+  </g>
+  <line x1="972" y1="138" x2="992" y2="138" stroke="#34d399" stroke-width="2" marker-end="url(#arrow-cyan)"/>
+
+  <!-- L5 -->
+  <g transform="translate(994, 68)">
+    <rect x="0" y="0" width="172" height="140" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="12" y="12" width="38" height="22" rx="6" fill="#155e75"/>
+    <text x="31" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#67e8f9">L5</text>
+    <text x="12" y="54" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">RL Closeout</text>
+    <text x="12" y="74" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">SHA-256 receipts</text>
+    <text x="12" y="92" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">7 waste penalties</text>
+    <text x="12" y="122" font-family="ui-monospace, monospace" font-size="11" fill="#22d3ee">EMA + UCB1 ranking</text>
+  </g>
+
+  <!-- Bottom Kernel Bar -->
+  <rect x="34" y="236" width="1132" height="114" rx="14" fill="#0a1219" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="56" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#67e8f9" letter-spacing="0.8">INCLUDED v2.0 FRONTIER PROMPTING &amp; AUTOPILOT KERNEL MODULES</text>
+
+  <g transform="translate(56, 280)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#e2e8f0">
+    <rect x="0" y="0" width="172" height="46" rx="8" fill="#111c26" stroke="#1e293b"/>
+    <text x="86" y="20" text-anchor="middle" font-weight="700" fill="#6ee7b7">12-Gate Audit</text>
+    <text x="86" y="36" text-anchor="middle" font-size="10.5" fill="#94a3b8">G1–G12 + Sandboxes</text>
+
+    <rect x="184" y="0" width="172" height="46" rx="8" fill="#111c26" stroke="#1e293b"/>
+    <text x="270" y="20" text-anchor="middle" font-weight="700" fill="#67e8f9">KV Telemetry</text>
+    <text x="270" y="36" text-anchor="middle" font-size="10.5" fill="#94a3b8">&gt;=4096 tok prefix</text>
+
+    <rect x="368" y="0" width="172" height="46" rx="8" fill="#111c26" stroke="#1e293b"/>
+    <text x="454" y="20" text-anchor="middle" font-weight="700" fill="#6ee7b7">Provenance</text>
+    <text x="454" y="36" text-anchor="middle" font-size="10.5" fill="#94a3b8">Line + SHA-256 check</text>
+
+    <rect x="552" y="0" width="172" height="46" rx="8" fill="#111c26" stroke="#1e293b"/>
+    <text x="638" y="20" text-anchor="middle" font-weight="700" fill="#67e8f9">Scar Ledger</text>
+    <text x="638" y="36" text-anchor="middle" font-size="10.5" fill="#94a3b8">8 seeds + immune rules</text>
+
+    <rect x="736" y="0" width="172" height="46" rx="8" fill="#111c26" stroke="#1e293b"/>
+    <text x="822" y="20" text-anchor="middle" font-weight="700" fill="#6ee7b7">ADK 2.0 + GEPA</text>
+    <text x="822" y="36" text-anchor="middle" font-size="10.5" fill="#94a3b8">JoinNode + Pareto</text>
+
+    <rect x="920" y="0" width="168" height="46" rx="8" fill="#111c26" stroke="#1e293b"/>
+    <text x="1004" y="20" text-anchor="middle" font-weight="700" fill="#67e8f9">Red-Team</text>
+    <text x="1004" y="36" text-anchor="middle" font-size="10.5" fill="#94a3b8">12/12 Attacks Blocked</text>
+  </g>
+</svg>

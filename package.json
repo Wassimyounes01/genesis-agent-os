@@ -8,10 +8,12 @@
     "genesis-agent-os": "./bin/genesis-agent-os.cjs"
   },
   "files": [
+    "assets/",
     "bin/",
     "lib/",
     "scripts/",
     "templates/",
+    "CONTRIBUTING.md",
     "LICENSE",
     "README.md",
     "QUICKSTART.md"
