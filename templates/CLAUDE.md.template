@@ -1,0 +1,18 @@
+# Workspace Constitution (CLAUDE.md)
+
+This file defines non-negotiable operating constraints for coding and research agents in this repository.
+
+## 1. Ground Truth & Verification
+- Never claim completion without running executable checks (`node --test`, `genesis-agent-os verify`, or domain-specific tests) and citing concrete outputs.
+- Zero-item checks are vacuous (`exit 2`) and grant zero positive reward.
+- Independent verification: the author of a change cannot self-grade or self-endorse its own outcome (`authorAgent !== verifierAgent`).
+
+## 2. Progressive Disclosure & Token Economy
+- Keep always-loaded rule files (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.cursor/rules/*`) under 24 KB per file and 20,000 estimated tokens aggregate.
+- Use `genesis-agent-os route "<query>" --compact` to select at most 3 relevant skills and a `<= 6`-file read shortlist instead of scanning the entire tree.
+- Match prompt ceremony to task size (`micro <= 3 KB` for trivial single edits, `standard` for focused paired work, `full` for parallel swarms).
+
+## 3. Multi-Agent Swarm & Learning Hygiene
+- Pre-flight every multi-worker plan with `genesis-agent-os swarm-check --plan <plan.json>`.
+- Record verified outcomes with `genesis-agent-os rl record` and share verified peer lessons through `genesis-agent-os teach`.
+- Run `genesis-agent-os audit` and `genesis-agent-os organize --verify-safe` before cleaning workspace clutter.

@@ -1,0 +1,18 @@
+---
+name: example-skill
+description: Template skill showing concise metadata-first progressive disclosure for Genesis Agent OS workspaces.
+---
+
+# Example Skill
+
+## When to Use
+Use this skill when executing bounded tasks in this domain that require repeatable checks and explicit rollback steps.
+
+## Workflow
+1. Route context with `genesis-agent-os route "<objective>" --compact`.
+2. Read only the routed shortlist files before editing.
+3. Run executable verification commands and capture SHA-256 artifact digests before claiming completion.
+
+## Boundaries
+- Keep instructions under 10 KB in `SKILL.md`; place deep references under `references/`.
+- Never embed secrets, credentials, or personal data in prompts or peer lessons.

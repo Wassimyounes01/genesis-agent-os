@@ -1,0 +1,40 @@
+{
+  "name": "genesis-agent-os",
+  "version": "2.0.0",
+  "description": "Zero-dependency, portable MIT agent operating system (v2.0): sub-50ms capability routing, 6-layer task compilation, 12-gate frontier prompt auditing, cross-family swarm contracts, ADK 2.0 export, GEPA reflection, claim provenance, blast-radius scanning, scar immune memory, sub-2KB checkpoints, unseen holdouts, anti-gaming RL, peer teaching, and 12-attack red-team fuzzing.",
+  "license": "MIT",
+  "main": "./lib/fs-safe.cjs",
+  "bin": {
+    "genesis-agent-os": "./bin/genesis-agent-os.cjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "scripts/",
+    "templates/",
+    "LICENSE",
+    "README.md",
+    "QUICKSTART.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.cjs",
+    "demo": "node bin/genesis-agent-os.cjs demo",
+    "verify": "node bin/genesis-agent-os.cjs verify"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "ai-agents",
+    "multi-agent",
+    "swarm",
+    "prompt-engineering",
+    "capability-router",
+    "reinforcement-learning",
+    "claude-code",
+    "cursor",
+    "codex",
+    "antigravity",
+    "zero-dependency"
+  ]
+}
