@@ -43,6 +43,7 @@ test('genesis-agent-os v2.0 package contains 0 seller/personal markers or secret
   ].join('|'), 'i');
   function walk(dir, acc = []) {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (e.name === '.git') continue; // Local checkout metadata is outside the distributed package.
       const f = path.join(dir, e.name);
       if (e.isDirectory()) walk(f, acc);
       else if (e.isFile()) acc.push(f);

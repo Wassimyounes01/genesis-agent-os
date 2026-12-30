@@ -16,6 +16,22 @@ A developer asks for a parser and a report renderer. The parser needs a test for
 
 The plan organizes the work. You still need to implement the change and run the checks on the resulting files.
 
+## Need just the prompt audit?
+
+**Frontier Autopilot now ships here.** Choose [the two-minute evidence exercise](frontier.md) or [download only the Frontier kit](../../releases/download/standalone-2026.12/frontier-prompting-autopilot-kit.zip). Both use the same twelve library files. The independent kit retains its original import and command. If you already use this repository, run `node bin/frontier-autopilot.cjs verify` here. You need only one copy.
+
+## A password reset email shows the wrong expiry time
+
+Ask a coding assistant for a fix and it may start by changing the text. The time could also come from configuration. Working in the wrong file can produce a convincing but incorrect patch.
+
+**Worked example** — Use a small sample project with a message template and a settings file. Request a plan to make the displayed expiry agree with the configured duration. Inspect which files the planner suggests. Assign one owner to the change and another to check the rendered example. Change the fixture from 15 minutes to 30 and expect the displayed value to follow it.
+
+**What you gain** — The plan gives a reviewer an observable failure to challenge. A message hard-coded to 15 passes the first example and fails the second.
+
+**When to keep it simple** — If you already know the exact typo to fix, edit it directly. The planner does not run this application test.
+
+[Compare related tools](../../../genesis-suite/blob/codex/initial-release/TOOLS.md) · [Test against your current workflow](../../../genesis-suite/blob/codex/initial-release/WORKFLOWS.md)
+
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-%3E%3D20.0.0-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js >= 20.0.0" />
   <img src="https://img.shields.io/badge/Dependencies-0_npm_packages-06b6d4?style=for-the-badge" alt="Zero npm Dependencies" />

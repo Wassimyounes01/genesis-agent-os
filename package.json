@@ -5,7 +5,8 @@
   "license": "MIT",
   "main": "./lib/fs-safe.cjs",
   "bin": {
-    "genesis-agent-os": "./bin/genesis-agent-os.cjs"
+    "genesis-agent-os": "./bin/genesis-agent-os.cjs",
+    "frontier-autopilot": "./bin/frontier-autopilot.cjs"
   },
   "files": [
     "assets/",
@@ -13,6 +14,10 @@
     "lib/",
     "scripts/",
     "templates/",
+    "tests/frontier-autopilot.test.cjs",
+    "examples/frontier/",
+    "LICENSE.frontier",
+    "frontier.md",
     "CONTRIBUTING.md",
     "LICENSE",
     "README.md",
@@ -20,6 +25,7 @@
   ],
   "scripts": {
     "test": "node --test tests/*.test.cjs",
+    "export:frontier": "node scripts/export-frontier.cjs",
     "demo": "node bin/genesis-agent-os.cjs demo",
     "verify": "node bin/genesis-agent-os.cjs verify"
   },
