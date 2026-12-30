@@ -2,6 +2,20 @@
   <img src="./assets/banner.svg" alt="Genesis Agent OS v2.0 — Zero-Dependency Portable Agent Operating System" width="100%" />
 </p>
 
+Turn a coding request into a project-specific work plan. Genesis Agent OS looks for relevant files, identifies who should do what and describes how to check the outcome.
+
+## What should happen between a request and a code change?
+
+A developer asks for a parser and a report renderer. The parser needs a test for malformed input. The renderer needs a consistent example of the parsed data. Use the planning output to agree on that example and split the files before the two tasks start.
+
+- **Scope a bug fix** — Start with a short routing result to find the likely part of the project and decide whether a small task needs a larger plan.
+- **Plan a larger change** — Review assigned files and checks together before parallel work begins. Catch gaps such as a new feature with no named reviewer.
+
+> [!TIP]
+> Run `npm run demo`. Check `routeFastAndCompact`, `microValid` and `fullValid`, then inspect [the sample requests](tests/routing-layers.test.cjs).
+
+The plan organizes the work. You still need to implement the change and run the checks on the resulting files.
+
 <p align="center">
   <img src="https://img.shields.io/badge/Node.js-%3E%3D20.0.0-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js >= 20.0.0" />
   <img src="https://img.shields.io/badge/Dependencies-0_npm_packages-06b6d4?style=for-the-badge" alt="Zero npm Dependencies" />
